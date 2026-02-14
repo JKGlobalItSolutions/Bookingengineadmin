@@ -4,9 +4,9 @@
 const config = {
   // API Configuration
   api: {
-    base: 'http://localhost:5000',
-    rooms: 'http://localhost:5000/rooms',
-    bookings: 'http://localhost:5000/bookings'
+    base: 'https://bookingenginebackend-e7vo.onrender.com',
+    rooms: 'https://bookingenginebackend-e7vo.onrender.com/rooms',
+    bookings: 'https://bookingenginebackend-e7vo.onrender.com/bookings'
   },
 
   // EmailJS Configuration

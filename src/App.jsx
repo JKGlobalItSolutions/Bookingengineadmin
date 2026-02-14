@@ -18,7 +18,7 @@ import UserProfile from "./components/UserProfile";
 
 function App() {
   return (
-    <BrowserRouter basename="/Booking-engine-admin/">
+    <BrowserRouter basename="/Bookingengineadmin/">
       <Routes>
         {/* Public Routes - No Navbar */}
         <Route path="/" element={<Register />} />
